@@ -1,0 +1,95 @@
+@charset "utf-8";
+body{background-color:#37383c;}
+/*login*/
+#regbot {display:block;}
+.loginDiv{border:none;width:538px;background:none;}
+.login_hd{background:url(../images1/tbg.gif) no-repeat;padding:37px 25px 0; }
+#login_tagnum{background:url(../images1/ptlogin.gif) repeat-y 0 0;padding:0 5px;}
+.login_fd{background:url(../images1/ptlogin.gif) no-repeat -538px 0;height:23px;}
+.login_close{background:url(../images1/closed.gif) no-repeat;width:15px;height:15px;top:8px;}
+.login_close:hover{background-position:0 -15px;}
+/*.login_horizon .ptlogin_btn, .login_vertical .ptlogin_btn{background:url(../images1/spriteV4.png) no-repeat;width:73px; height:28px; overflow:hidden;}*/
+.login_horizon a, .login_vertical a{color:#ffaa00;}
+.login_vertical .login_hor .q_tip{color:#899999;}
+.login_vertical .login_hor label{color:#899999;}
+#login_tag{height:28px;}
+#login_tag li, #login_tag li a, #login_tag li.selectTag, #login_tag li.selectTag a{background:url(../images1/ptlogin_tab.gif) no-repeat;}
+#login_tag li{width:84px;height:28px;padding:0;text-align:center;}
+#login_tag li a{width:84px;height:28px;padding:0;text-align:center;line-height:28px;}
+#login_tag li.selectTag a{background-position:0 0;color:#fff;}
+#login_tag li a{background-position:-84px 0;color:#464646;}
+#login_tag li{top:1px;}
+/*.login_vertical #login_simple_toregister{background:url(../images1/spriteV4.png) no-repeat -74px 0;width:73px;height:28px;overflow:hidden;}*/
+.login_vertical .ptlogin_register{background:url(../images1/spriteV4.png) no-repeat 0 -58px;width:99px;height:29px;overflow:hidden;}
+
+.login_new {border-top:1px solid #000;width:100%;margin:0 auto}
+#reg_autoLogin_tip{color:#899999;}
+.agr_arr{ background-color:#fff;}
+
+.regSelect a{border:1px solid #4d4e52;}
+.regSelect a:hover{border:1px solid #909090;}
+.regSelect .q_name{color:#fff;}
+.q_regtype{width:493px;height:31px;padding:0 10px;line-height:31px;background:url(../images1/ptl_bg.gif) no-repeat;}
+.q_regtype li.cur_regtype{color:#c66415;}
+.login_horizon a, .login_vertical a{color:#c6c7c8;}
+/*#popup_reg_div{padding:0;}*/
+#regbot{background:none;border-top:1px solid #494949;}
+#regbot .regtip{color:#ccc;font-weight:bold;}
+.login_horizon a, .login_vertical a{color:#ff7200;}
+.q_regtype ul li a{color:#c6c7c8;}
+
+#lf_label_simple_username{display:inline;}
+#login_toregister{display:none;}
+#login_remember_passwd_tip {display:inline;}
+#login_autoLogin_tip {display:inline;}
+#login_autoLogin {display:inline;}
+#reg_autoLogin_tip {display:inline;}
+#login_remember_passwd_tip {display:none;}
+#popup_login_div #login_toregister{ display:none;}
+
+.login_vertical .login_hor .input_tip_err{border:none;background:url(http://ptlogin.3304399.net/resource/images/q_sprite.png) no-repeat -150px -51px;color:#fff;}
+.q_countdown{ /*background:url(../images1/yz_bg.gif) no-repeat;*/ background:#aaa;width:105px;}
+
+.q_regtype{color:#FFBA00;}
+.login_success ul{color:#fff;}
+.login_bc{background:url(../images1/spriteV4.png) no-repeat -80px -171px;}
+.login_success{padding:25px 0 0 110px;}
+.login_comfirm{color:#efe1bb;}
+.login_success a{color:#F33;}
+.login_success #postRegAction a{color:#fff;}
+
+.q_wxts{background:none;border:none;}
+.q_countdown{color:#C6C7C8;}
+.q_nc_tip p{color:#899999;}
+.q_wxts dt{color:#fff2b5;}
+.q_wxts dd{color:#fff2b5;}
+.ue_tip li{height:18px;line-height:19px;}
+
+#auto_reg_tip, #auto_reg_simple_tip{color:#fff2b5;}
+.login_success p{color:#ccc;}
+.login_success .continu_ok{background:url(../images1/spriteV4.png) no-repeat -80px -171px;height:72px;height:30px;}
+.btn_later{background:url(../images1/yh_say.png) no-repeat;}
+
+.wxtip{background:#46474B;border:1px solid #353639;}
+.wxtip .num{color:#FF8A00;}
+.wxtip a{color:#FF8A00;}
+.wx_dv{color: #CCCCCC;}
+.wxtip dt,.wxtip dd{color:#ccc;}
+
+.login_vertical #hr_label_qqlogin, .login_vertical #hr_label_weibologin, .login_vertical #hr_label_taobaologin{color:#c8b46f;}
+.login_logging a{color:#c8b46f;}
+.login_logging span{color:#899999;}
+#login_welcome .login_nick{color:#c8b46f;}
+#ext_login_btn{color:#899999;}
+
+.login_qrmodule .qr_msg span{background:url(http://imga3.4399.cn/upload_pic/2015/5/13/4399_10333397331.png) no-repeat;}
+.login_qrmodule .qr_correctdiv{background:url(http://imga3.4399.cn/upload_pic/2015/5/13/4399_10333397331.png) no-repeat 0 -17px;color:#fff}
+
+/*定制 0523*/
+#popup_login_div #qq_login .ftip, .login_logging .ftip{ color:#afafaf;}
+#reg_eula_info{ color:#b3b3b3; }
+
+/*注册成功之后*/
+.login_success .success_ico{
+	background: url(../images/ptlogin_sucess_tip.png?v=130504) no-repeat;
+}

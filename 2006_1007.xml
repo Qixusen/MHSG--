@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pngList path="2006_1007.png">
+  <SubPng frame="1" hasData="true" hasMul="true" frameX="0" frameY="0">
+    <child weapon="true" a="-0.15325927734375" b="-0.1344757080078125" c="-0.134185791015625" d="0.157073974609375" tx="-9" ty="0.75"/>
+    <child weapon="false" x="0" y="0" frameX="-26" frameY="-96" width="56" height="102"/>
+  </SubPng>
+  <SubPng frame="2" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="1"/>
+  <SubPng frame="3" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="1"/>
+  <SubPng frame="4" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="1"/>
+  <SubPng frame="5" hasData="true" hasMul="true" frameX="0" frameY="0">
+    <child weapon="true" a="-0.1550750732421875" b="-0.1318359375" c="-0.131500244140625" d="0.1588745266199112" tx="-8.5" ty="1.25"/>
+    <child weapon="false" x="56" y="0" frameX="-26" frameY="-95" width="56" height="101"/>
+  </SubPng>
+  <SubPng frame="6" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="5"/>
+  <SubPng frame="7" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="5"/>
+  <SubPng frame="8" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="5"/>
+  <SubPng frame="9" hasData="true" hasMul="true" frameX="0" frameY="0">
+    <child weapon="true" a="-0.1567230224609375" b="-0.1295928955078125" c="-0.1291961669921875" d="0.1605072021484375" tx="-7.75" ty="1.75"/>
+    <child weapon="false" x="112" y="0" frameX="-26" frameY="-95" width="56" height="101"/>
+  </SubPng>
+  <SubPng frame="10" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="9"/>
+  <SubPng frame="11" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="9"/>
+  <SubPng frame="12" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="9"/>
+  <SubPng frame="13" hasData="true" hasMul="true" frameX="0" frameY="0">
+    <child weapon="true" a="-0.1590271145105362" b="-0.1274871826171875" c="-0.127044677734375" d="0.162811279296875" tx="-7.25" ty="2.25"/>
+    <child weapon="false" x="168" y="0" frameX="-26" frameY="-94" width="57" height="100"/>
+  </SubPng>
+  <SubPng frame="14" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="13"/>
+  <SubPng frame="15" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="13"/>
+  <SubPng frame="16" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="13"/>
+  <SubPng frame="17" hasData="true" hasMul="true" frameX="0" frameY="0">
+    <child weapon="true" a="-0.156829833984375" b="-0.1297149658203125" c="-0.12933349609375" d="0.160614013671875" tx="-7.75" ty="1.75"/>
+    <child weapon="false" x="225" y="0" frameX="-26" frameY="-95" width="56" height="101"/>
+  </SubPng>
+  <SubPng frame="18" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="17"/>
+  <SubPng frame="19" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="17"/>
+  <SubPng frame="20" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="17"/>
+  <SubPng frame="21" hasData="true" hasMul="true" frameX="0" frameY="0">
+    <child weapon="true" a="-0.1549530029296875" b="-0.1317291259765625" c="-0.13140869140625" d="0.1587371826171875" tx="-8.5" ty="1.25"/>
+    <child weapon="false" x="281" y="0" frameX="-26" frameY="-95" width="56" height="101"/>
+  </SubPng>
+  <SubPng frame="22" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="21"/>
+  <SubPng frame="23" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="21"/>
+  <SubPng frame="24" hasData="false" hasMul="false" frameX="0" frameY="0" dataFrame="21"/>
+  <SubPng frame="25" hasData="true" hasMul="true" frameX="0" frameY="0">
+    <child weapon="true" a="-0.15325927734375" b="-0.1344757080078125" c="-0.134185791015625" d="0.157073974609375" tx="-9.25" ty="0.75"/>
+    <child weapon="false" x="337" y="0" frameX="-26" frameY="-96" width="56" height="102"/>
+  </SubPng>
+</pngList>

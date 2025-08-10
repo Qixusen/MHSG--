@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pngList path="2003.png">
+  <SubPng frame="1" hasData="true" hasMul="true" frameX="0" frameY="0">
+    <child weapon="false" x="0" y="0" frameX="0" frameY="-2" width="61" height="74"/>
+  </SubPng>
+</pngList>
